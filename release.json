@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "Agent 自动循环 · 正式版",
+    "en": "Agent Auto Loop · Release"
+  },
+  "metadata": {
+    "categories": {},
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "@menghun3-cn/dsh-agent-autoloop",
+      "title": {
+        "zh": "Agent 自动循环",
+        "en": "Agent Auto Loop"
+      },
+      "description": {
+        "zh": "规则驱动的后台 Agent 自动循环插件",
+        "en": "Rule-driven background agent loop plugin"
+      },
+      "metadata": {
+        "keywords": [],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": []
+    }
+  ]
+}
