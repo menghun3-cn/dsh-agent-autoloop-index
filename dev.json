@@ -27,6 +27,17 @@
       },
       "versions": [
         {
+          "version": "0.1.4-dev.16",
+          "publishTimestamp": 1796701863,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/menghun3-cn/dsh-agent-autoloop-dev",
+            "commit": "9db0a2bc97ea89d2e40c42ce0cfd2b4dbead53d5",
+            "path": "packages/dsh-agent-autoloop"
+          },
+          "engines": {}
+        },
+        {
           "version": "0.1.4-dev.15",
           "publishTimestamp": 1796435040,
           "source": {
